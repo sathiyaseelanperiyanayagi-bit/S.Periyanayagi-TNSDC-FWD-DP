@@ -1,0 +1,64 @@
+Html 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>s.periyanayagi | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>s.periyanayagi</h1>
+    <p>B.Sc. Computer Science</p>
+    <p>C. Kandaswami Naidu College for Women</p>
+  </header>
+
+  <section>
+    <h2>About Me</h2>
+    <p>Hello! I am s.periyanayanagi, a Computer Science student passionate about technology and learning new skills.</p>
+  </section>
+
+  <section>
+    <h2>Skills</h2>
+    <p>- Programming Basics</p>
+    <p>- Web Development</p>
+    <p>- Problem Solving</p>
+  </section>
+
+  <section>
+    <h2>Contact</h2>
+    <p>Email: periyanayagi@example.com</p>
+    <p>Phone: +91 90253  84923</p>
+    <button class="btn" onclick="sayHello()">Say Hello</button>
+  </section>
+
+  <section>
+    <h2>Contact Form</h2>
+    <form id="contactForm">
+      <label for="name">Name:</label>
+      <input type="text" id="name" required>
+
+      <label for="gender">Gender:</label>
+      <select id="gender" required>
+        <option value="">Select</option>
+        <option value="Female">Female</option>
+        <option value="Male">Male</option>
+        <option value="Other">Other</option>
+      </select>
+
+      <label for="contact">Contact No:</label>
+      <input type="tel" id="contact" pattern="[0-9]{10}" placeholder="Enter 10-digit number" required>
+
+      <button type="submit" class="btn">Submit</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 | S.periyanayagi</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
